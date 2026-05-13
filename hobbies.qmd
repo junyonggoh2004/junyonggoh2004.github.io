@@ -1,0 +1,37 @@
+---
+title: "Hobbies"
+---
+
+## What I Enjoy Outside Coursework
+
+I like keeping this page more personal because a portfolio should show more than assignments. These interests help me recharge and often influence how I think about design, storytelling, and problem solving.
+
+::: {.feature-grid}
+::: {.feature-card}
+### Travel And Places
+
+Travel helps me notice how people interact with spaces, signs, transport systems, food, and technology. Those observations often become useful when thinking about user experience.
+:::
+
+::: {.feature-card}
+### Movies And Stories
+
+Good films are a reminder that pacing matters. The same idea applies to presentations, dashboards, and websites: reveal the right detail at the right time.
+:::
+
+::: {.feature-card}
+### Food And Recipes
+
+Cooking is a practical form of iteration. Small changes in timing, ingredients, or sequence can completely change the final result.
+:::
+
+::: {.feature-card}
+### Learning Notes
+
+I keep notes on concepts, useful commands, and mistakes I do not want to repeat. Writing notes makes learning more durable.
+:::
+:::
+
+## A Personal Rule
+
+When I learn something new, I try to turn it into a small output: a note, a chart, a working prototype, or an explanation. That habit makes progress visible and gives me something to improve later.

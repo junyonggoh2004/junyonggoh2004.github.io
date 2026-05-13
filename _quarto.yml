@@ -3,12 +3,21 @@ project:
   output-dir: docs
 
 website:
-  title: "temp_website"
+  title: "Jun Yong Goh"
+  favicon: docs/sit.png
   navbar:
+    logo: docs/sit.png
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: project.qmd
+        text: FYP Project
+      - href: dataviz.qmd
+        text: Data Viz
+      - href: hobbies.qmd
+        text: Hobbies
+      - href: genai-reflection.qmd
+        text: GenAI Reflection
 
 format:
   html:
@@ -17,6 +26,8 @@ format:
       - brand
     css: styles.css
     toc: true
+    toc-depth: 3
+    toc-location: left
 
 editor: visual
 

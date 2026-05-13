@@ -2,9 +2,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "temp_website",
+    "title": "Home",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "I am a student at the Singapore Institute of Technology who enjoys building practical digital products, working with data, and turning technical ideas into clear stories. This website is a compact portfolio of the work, learning, and reflections that represent me.\nMy current interests sit around software development, analytics, and using technology to solve everyday problems. I like projects that have a visible outcome: a dashboard that makes a pattern easier to see, an app that reduces manual work, or a short write-up that helps someone understand a concept faster.\n\nView My Project Read My GenAI Reflection\n\n\n\n\n\n\nPortfolio desk scene showing coding and data work"
   },
   {
     "objectID": "about.html",
@@ -12,5 +12,138 @@
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "index.html#what-this-site-covers",
+    "href": "index.html#what-this-site-covers",
+    "title": "Home",
+    "section": "What This Site Covers",
+    "text": "What This Site Covers\n\n\nProject Work\nA featured project page that explains the problem, solution, process, and what I learned from building it.\n\n\nData Visualization\nA short visual story using a chart to show how different learning activities contribute to a balanced student workload.\n\n\nPersonal Interests\nNotes on the activities that keep me curious outside coursework, including travel, food, media, and learning habits.\n\n\nGenAI Reflection\nA reflection on how I used generative AI in this lab, where it helped, and what still required my own judgement."
+  },
+  {
+    "objectID": "index.html#a-quick-introduction",
+    "href": "index.html#a-quick-introduction",
+    "title": "Home",
+    "section": "A Quick Introduction",
+    "text": "A Quick Introduction\n\n\n\n\n\nSingapore Institute of Technology logo\n\n\n\n\nI approach learning by building. When I work on an assignment or side project, I usually start by identifying the user need, then sketching the simplest version that can demonstrate the idea. From there, I refine the design, test the workflow, and document what changed along the way.\nThis site was created with Quarto and GitHub Pages. I used it as a chance to practise writing for a public audience: concise enough to scan, but detailed enough to show the thinking behind each piece of work."
+  },
+  {
+    "objectID": "project.html",
+    "href": "project.html",
+    "title": "FYP Project",
+    "section": "",
+    "text": "Portfolio hero image with laptop, study materials, code, and charts\n\n\n\nThis project concept focuses on a simple problem: students often track deadlines, study sessions, project meetings, and personal commitments in separate places. When the information is scattered, it becomes harder to see whether the week is realistic.\nThe dashboard idea brings those signals together into one view. It highlights upcoming deadlines, study load, project milestones, and reflection notes so a student can plan the week with more context."
+  },
+  {
+    "objectID": "project.html#project-student-productivity-dashboard",
+    "href": "project.html#project-student-productivity-dashboard",
+    "title": "FYP Project",
+    "section": "",
+    "text": "Portfolio hero image with laptop, study materials, code, and charts\n\n\n\nThis project concept focuses on a simple problem: students often track deadlines, study sessions, project meetings, and personal commitments in separate places. When the information is scattered, it becomes harder to see whether the week is realistic.\nThe dashboard idea brings those signals together into one view. It highlights upcoming deadlines, study load, project milestones, and reflection notes so a student can plan the week with more context."
+  },
+  {
+    "objectID": "project.html#why-i-am-proud-of-it",
+    "href": "project.html#why-i-am-proud-of-it",
+    "title": "FYP Project",
+    "section": "Why I Am Proud Of It",
+    "text": "Why I Am Proud Of It\nThe project is not only about making a page look useful. It combines several skills that matter in real technical work:\n\nStructuring messy information into usable categories.\nDesigning an interface that helps users make decisions quickly.\nThinking about what data should be shown, hidden, summarised, or explained.\nWriting clearly enough that another person can understand the motivation and workflow."
+  },
+  {
+    "objectID": "project.html#key-features",
+    "href": "project.html#key-features",
+    "title": "FYP Project",
+    "section": "Key Features",
+    "text": "Key Features\n\n\nWeekly Overview\nShows assignments, lab work, meetings, and independent study sessions in a single timeline.\n\n\nWorkload Signals\nUses simple indicators to flag weeks that may be overloaded before they become stressful.\n\n\nReflection Notes\nEncourages short end-of-week notes so the student can learn from what worked and what did not."
+  },
+  {
+    "objectID": "project.html#lessons-learned",
+    "href": "project.html#lessons-learned",
+    "title": "FYP Project",
+    "section": "Lessons Learned",
+    "text": "Lessons Learned\nThe biggest lesson was that a good project needs both implementation and communication. A dashboard can contain many charts and controls, but it only becomes useful when the user immediately understands what action to take next.\nIf I continued developing this project, I would prototype the interface with real users, compare different chart layouts, and test whether the dashboard actually improves weekly planning decisions."
+  },
+  {
+    "objectID": "dataviz.html",
+    "href": "dataviz.html",
+    "title": "Data Visualization",
+    "section": "",
+    "text": "This visualization shows a sample breakdown of weekly learning activities. The goal is not to claim that every week looks exactly like this, but to show how different types of work compete for limited time.\n\n\n\nLectures15h\n\n\nLabs11h\n\n\nProjects18h\n\n\nRevision9h\n\n\nReflection4h"
+  },
+  {
+    "objectID": "dataviz.html#how-i-spend-a-balanced-study-week",
+    "href": "dataviz.html#how-i-spend-a-balanced-study-week",
+    "title": "Data Visualization",
+    "section": "",
+    "text": "This visualization shows a sample breakdown of weekly learning activities. The goal is not to claim that every week looks exactly like this, but to show how different types of work compete for limited time.\n\n\n\nLectures15h\n\n\nLabs11h\n\n\nProjects18h\n\n\nRevision9h\n\n\nReflection4h"
+  },
+  {
+    "objectID": "dataviz.html#what-the-chart-shows",
+    "href": "dataviz.html#what-the-chart-shows",
+    "title": "Data Visualization",
+    "section": "What The Chart Shows",
+    "text": "What The Chart Shows\nProject work takes the largest share of time because it includes coding, documentation, testing, and coordination. Lectures and labs provide structure, while revision and reflection help turn weekly activity into actual learning.\nThe story behind the chart is that productivity is not just about doing more hours. It is about balancing different kinds of effort. A week with only project work may feel productive, but without revision and reflection it becomes easier to miss the deeper learning."
+  },
+  {
+    "objectID": "dataviz.html#what-i-would-improve",
+    "href": "dataviz.html#what-i-would-improve",
+    "title": "Data Visualization",
+    "section": "What I Would Improve",
+    "text": "What I Would Improve\nIf this were based on a real dataset, I would collect entries over several weeks and compare patterns before and after assessment periods. A time-series chart could then show how workload changes across the trimester."
+  },
+  {
+    "objectID": "hobbies.html",
+    "href": "hobbies.html",
+    "title": "Hobbies",
+    "section": "",
+    "text": "I like keeping this page more personal because a portfolio should show more than assignments. These interests help me recharge and often influence how I think about design, storytelling, and problem solving.\n\n\n\nTravel helps me notice how people interact with spaces, signs, transport systems, food, and technology. Those observations often become useful when thinking about user experience.\n\n\n\nGood films are a reminder that pacing matters. The same idea applies to presentations, dashboards, and websites: reveal the right detail at the right time.\n\n\n\nCooking is a practical form of iteration. Small changes in timing, ingredients, or sequence can completely change the final result.\n\n\n\nI keep notes on concepts, useful commands, and mistakes I do not want to repeat. Writing notes makes learning more durable."
+  },
+  {
+    "objectID": "hobbies.html#what-i-enjoy-outside-coursework",
+    "href": "hobbies.html#what-i-enjoy-outside-coursework",
+    "title": "Hobbies",
+    "section": "",
+    "text": "I like keeping this page more personal because a portfolio should show more than assignments. These interests help me recharge and often influence how I think about design, storytelling, and problem solving.\n\n\n\nTravel helps me notice how people interact with spaces, signs, transport systems, food, and technology. Those observations often become useful when thinking about user experience.\n\n\n\nGood films are a reminder that pacing matters. The same idea applies to presentations, dashboards, and websites: reveal the right detail at the right time.\n\n\n\nCooking is a practical form of iteration. Small changes in timing, ingredients, or sequence can completely change the final result.\n\n\n\nI keep notes on concepts, useful commands, and mistakes I do not want to repeat. Writing notes makes learning more durable."
+  },
+  {
+    "objectID": "hobbies.html#a-personal-rule",
+    "href": "hobbies.html#a-personal-rule",
+    "title": "Hobbies",
+    "section": "A Personal Rule",
+    "text": "A Personal Rule\nWhen I learn something new, I try to turn it into a small output: a note, a chart, a working prototype, or an explanation. That habit makes progress visible and gives me something to improve later."
+  },
+  {
+    "objectID": "genai-reflection.html",
+    "href": "genai-reflection.html",
+    "title": "GenAI Reflection",
+    "section": "",
+    "text": "For this lab, I used generative AI as a development and writing assistant while building the Quarto website. It helped me move from a basic template to a more complete portfolio structure with a homepage, project page, data visualization page, hobbies page, and this reflection."
+  },
+  {
+    "objectID": "genai-reflection.html#reflection-on-using-genai",
+    "href": "genai-reflection.html#reflection-on-using-genai",
+    "title": "GenAI Reflection",
+    "section": "",
+    "text": "For this lab, I used generative AI as a development and writing assistant while building the Quarto website. It helped me move from a basic template to a more complete portfolio structure with a homepage, project page, data visualization page, hobbies page, and this reflection."
+  },
+  {
+    "objectID": "genai-reflection.html#how-it-helped",
+    "href": "genai-reflection.html#how-it-helped",
+    "title": "GenAI Reflection",
+    "section": "How It Helped",
+    "text": "How It Helped\nGenAI was useful for quickly generating a first structure. Instead of starting with a blank page, I could describe the assignment requirements and receive a draft site plan. It also helped with wording, page organisation, and CSS ideas that made the website feel more polished.\nAnother useful part was iteration. When something was too plain, I could ask for a stronger layout or more specific content. This made the process faster, especially for deciding what sections each page should include."
+  },
+  {
+    "objectID": "genai-reflection.html#what-was-challenging",
+    "href": "genai-reflection.html#what-was-challenging",
+    "title": "GenAI Reflection",
+    "section": "What Was Challenging",
+    "text": "What Was Challenging\nThe main challenge was judgement. GenAI can produce fluent text, but not every sentence is accurate, personal, or appropriate for the assignment. I still needed to review the content, remove generic claims, and make sure the final website represented me rather than sounding like a random template.\nIt was also important to understand the tools myself. If I only copied the output without checking the Quarto files, navigation, images, and styling, I would not know how to fix the site later."
+  },
+  {
+    "objectID": "genai-reflection.html#what-i-learned",
+    "href": "genai-reflection.html#what-i-learned",
+    "title": "GenAI Reflection",
+    "section": "What I Learned",
+    "text": "What I Learned\nThe best use of GenAI was as a collaborator for drafting and refinement, not as a replacement for my own thinking. It helped with speed and presentation, while I remained responsible for the final decisions, accuracy, and meaning of the work.\nIn future open-book assessments, I would use GenAI to brainstorm structure, explain unfamiliar errors, and improve clarity. I would still verify the code, edit the writing in my own voice, and document how the tool influenced the final submission."
   }
 ]

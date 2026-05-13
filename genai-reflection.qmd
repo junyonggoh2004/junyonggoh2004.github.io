@@ -1,0 +1,25 @@
+---
+title: "GenAI Reflection"
+---
+
+## Reflection On Using GenAI
+
+For this lab, I used generative AI as a development and writing assistant while building the Quarto website. It helped me move from a basic template to a more complete portfolio structure with a homepage, project page, data visualization page, hobbies page, and this reflection.
+
+## How It Helped
+
+GenAI was useful for quickly generating a first structure. Instead of starting with a blank page, I could describe the assignment requirements and receive a draft site plan. It also helped with wording, page organisation, and CSS ideas that made the website feel more polished.
+
+Another useful part was iteration. When something was too plain, I could ask for a stronger layout or more specific content. This made the process faster, especially for deciding what sections each page should include.
+
+## What Was Challenging
+
+The main challenge was judgement. GenAI can produce fluent text, but not every sentence is accurate, personal, or appropriate for the assignment. I still needed to review the content, remove generic claims, and make sure the final website represented me rather than sounding like a random template.
+
+It was also important to understand the tools myself. If I only copied the output without checking the Quarto files, navigation, images, and styling, I would not know how to fix the site later.
+
+## What I Learned
+
+The best use of GenAI was as a collaborator for drafting and refinement, not as a replacement for my own thinking. It helped with speed and presentation, while I remained responsible for the final decisions, accuracy, and meaning of the work.
+
+In future open-book assessments, I would use GenAI to brainstorm structure, explain unfamiliar errors, and improve clarity. I would still verify the code, edit the writing in my own voice, and document how the tool influenced the final submission.

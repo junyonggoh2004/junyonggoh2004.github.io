@@ -1,0 +1,50 @@
+---
+title: "FYP Project"
+---
+
+## Project: Student Productivity Dashboard
+
+::: {.project-banner}
+![Portfolio hero image with laptop, study materials, code, and charts](assets/portfolio-hero.png)
+:::
+
+This project concept focuses on a simple problem: students often track deadlines, study sessions, project meetings, and personal commitments in separate places. When the information is scattered, it becomes harder to see whether the week is realistic.
+
+The dashboard idea brings those signals together into one view. It highlights upcoming deadlines, study load, project milestones, and reflection notes so a student can plan the week with more context.
+
+## Why I Am Proud Of It
+
+The project is not only about making a page look useful. It combines several skills that matter in real technical work:
+
+- Structuring messy information into usable categories.
+- Designing an interface that helps users make decisions quickly.
+- Thinking about what data should be shown, hidden, summarised, or explained.
+- Writing clearly enough that another person can understand the motivation and workflow.
+
+## Key Features
+
+::: {.feature-grid}
+::: {.feature-card}
+### Weekly Overview
+
+Shows assignments, lab work, meetings, and independent study sessions in a single timeline.
+:::
+
+::: {.feature-card}
+### Workload Signals
+
+Uses simple indicators to flag weeks that may be overloaded before they become stressful.
+:::
+
+::: {.feature-card}
+### Reflection Notes
+
+Encourages short end-of-week notes so the student can learn from what worked and what did not.
+:::
+:::
+
+## Lessons Learned
+
+The biggest lesson was that a good project needs both implementation and communication. A dashboard can contain many charts and controls, but it only becomes useful when the user immediately understands what action to take next.
+
+If I continued developing this project, I would prototype the interface with real users, compare different chart layouts, and test whether the dashboard actually improves weekly planning decisions.

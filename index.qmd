@@ -1,11 +1,64 @@
 ---
-title: "temp_website"
+title: "Home"
 ---
 
-This is a Quarto website.
+::: {.hero}
+::: {.hero-copy}
+# Hi, I am Jun Yong Goh
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I am a student at the Singapore Institute of Technology who enjoys building practical digital products, working with data, and turning technical ideas into clear stories. This website is a compact portfolio of the work, learning, and reflections that represent me.
 
-```{r}
-1 + 1
-```
+My current interests sit around software development, analytics, and using technology to solve everyday problems. I like projects that have a visible outcome: a dashboard that makes a pattern easier to see, an app that reduces manual work, or a short write-up that helps someone understand a concept faster.
+
+::: {.button-row}
+[View My Project](project.qmd){.btn .btn-primary}
+[Read My GenAI Reflection](genai-reflection.qmd){.btn .btn-outline-primary}
+:::
+:::
+
+::: {.hero-visual}
+![Portfolio desk scene showing coding and data work](assets/portfolio-hero.png)
+:::
+:::
+
+## What This Site Covers
+
+::: {.feature-grid}
+::: {.feature-card}
+### Project Work
+
+A featured project page that explains the problem, solution, process, and what I learned from building it.
+:::
+
+::: {.feature-card}
+### Data Visualization
+
+A short visual story using a chart to show how different learning activities contribute to a balanced student workload.
+:::
+
+::: {.feature-card}
+### Personal Interests
+
+Notes on the activities that keep me curious outside coursework, including travel, food, media, and learning habits.
+:::
+
+::: {.feature-card}
+### GenAI Reflection
+
+A reflection on how I used generative AI in this lab, where it helped, and what still required my own judgement.
+:::
+:::
+
+## A Quick Introduction
+
+::: {.split-section}
+::: {.profile-image}
+![Singapore Institute of Technology logo](sit.png)
+:::
+
+::: {.profile-copy}
+I approach learning by building. When I work on an assignment or side project, I usually start by identifying the user need, then sketching the simplest version that can demonstrate the idea. From there, I refine the design, test the workflow, and document what changed along the way.
+
+This site was created with Quarto and GitHub Pages. I used it as a chance to practise writing for a public audience: concise enough to scan, but detailed enough to show the thinking behind each piece of work.
+:::
+:::

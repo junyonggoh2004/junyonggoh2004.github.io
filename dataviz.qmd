@@ -1,0 +1,37 @@
+---
+title: "Data Visualization"
+---
+
+## How I Spend a Balanced Study Week
+
+This visualization shows a sample breakdown of weekly learning activities. The goal is not to claim that every week looks exactly like this, but to show how different types of work compete for limited time.
+
+::: {.viz-wrap}
+::: {.bar-chart aria-label="Bar chart of weekly learning activities"}
+::: {.bar-row}
+<span class="bar-label">Lectures</span><span class="bar-track"><span class="bar-fill lectures" style="width: 75%"></span></span><span class="bar-value">15h</span>
+:::
+::: {.bar-row}
+<span class="bar-label">Labs</span><span class="bar-track"><span class="bar-fill labs" style="width: 55%"></span></span><span class="bar-value">11h</span>
+:::
+::: {.bar-row}
+<span class="bar-label">Projects</span><span class="bar-track"><span class="bar-fill projects" style="width: 90%"></span></span><span class="bar-value">18h</span>
+:::
+::: {.bar-row}
+<span class="bar-label">Revision</span><span class="bar-track"><span class="bar-fill revision" style="width: 45%"></span></span><span class="bar-value">9h</span>
+:::
+::: {.bar-row}
+<span class="bar-label">Reflection</span><span class="bar-track"><span class="bar-fill reflection" style="width: 20%"></span></span><span class="bar-value">4h</span>
+:::
+:::
+:::
+
+## What The Chart Shows
+
+Project work takes the largest share of time because it includes coding, documentation, testing, and coordination. Lectures and labs provide structure, while revision and reflection help turn weekly activity into actual learning.
+
+The story behind the chart is that productivity is not just about doing more hours. It is about balancing different kinds of effort. A week with only project work may feel productive, but without revision and reflection it becomes easier to miss the deeper learning.
+
+## What I Would Improve
+
+If this were based on a real dataset, I would collect entries over several weeks and compare patterns before and after assessment periods. A time-series chart could then show how workload changes across the trimester.
